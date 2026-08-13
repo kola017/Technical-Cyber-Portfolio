@@ -57,13 +57,9 @@ The identified IP address was then used to establish an SSH connection from the 
 ssh <username>@<IP-address>
 Evidence
 
-Screenshot – Identifying the local user and IP address
+Screenshot1 – Identifying the local user and IP address
 
-Screenshot to be added
-
-Screenshot – Successful SSH connection to the Ubuntu server
-
-Screenshot to be added
+Screenshot2 – Successful SSH connection to the Ubuntu server
 
 Remote access was successfully established, demonstrating practical experience with Linux remote administration using SSH.
 
@@ -101,17 +97,11 @@ Initially, both files had permissions that allowed broader access. I tested the 
 
 Evidence
 
-Screenshot – Existing users and newly created accounts
+Screenshot 3 – Existing users and newly created accounts
 
-Screenshot to be added
+Screenshot 4 – IT and Finance groups
 
-Screenshot – IT and Finance groups
-
-Screenshot to be added
-
-Screenshot – Department-specific files and initial permissions
-
-Screenshot to be added
+Screenshot5 – Department-specific files and initial permissions
 
 I then logged in using the different user accounts to demonstrate the initial access configuration.
 
@@ -135,13 +125,9 @@ Access was denied, demonstrating that the configured group-based permissions wer
 
 Evidence
 
-Screenshot – IT group ownership and permissions
+Screenshot 6 – IT group ownership and permissions
 
-Screenshot to be added
-
-Screenshot – Bimbo receiving access denied
-
-Screenshot to be added
+Screenshot 7 – Bimbo receiving access denied
 
 Task 4 – Configuring and Validating Finance File Permissions
 
@@ -159,21 +145,13 @@ Finally, I used the cat command from the remote machine to display the contents 
 
 Evidence
 
-Screenshot – Finance file permissions
+Screenshot 8 – Finance file permissions
 
-Screenshot to be added
+Screenshot 9 – Kola denied write access to Finonly.txt
 
-Screenshot – Kola denied write access to Finonly.txt
+Screenshot 10 – Kola successfully accessing ITonly.txt
 
-Screenshot to be added
-
-Screenshot – Kola successfully accessing ITonly.txt
-
-Screenshot to be added
-
-Screenshot – Final file contents and permission validation
-
-Screenshot to be added
+Screenshot 11 – Final file contents and permission validation
 
 Security Controls Demonstrated
 
@@ -200,6 +178,7 @@ touch
 chgrp
 chmod
 cat
+
 Conclusion
 
 This project provided practical experience in performing core Linux system administration tasks through the command-line interface.
